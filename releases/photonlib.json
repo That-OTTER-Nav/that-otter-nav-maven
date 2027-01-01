@@ -1,0 +1,77 @@
+{
+  "fileName": "photonlib.json",
+  "name": "PhotonLib (That OTTER Nav)",
+  "version": "2026-R303",
+  "uuid": "81d6826a-603b-479b-905f-f17eac30f178",
+  "frcYear": "2026",
+  "mavenUrls": [
+    "https://that-otter-nav.github.io/that-otter-nav-maven/releases"
+  ],
+  "jsonUrl": "https://that-otter-nav.github.io/that-otter-nav-maven/releases/photonlib.json",
+  "conflictsWith": [
+    {
+      "uuid": "515fe07e-bfc6-11fa-b3de-0242ac130004",
+      "errorMessage": "This project has both the original PhotonLib and That OTTER Nav's PhotonLib. Remove one of them.",
+      "offlineFileName": "photonlib.json"
+    }
+  ],
+  "jniDependencies": [
+    {
+      "groupId": "io.github.that-otter-nav",
+      "artifactId": "photontargeting-cpp",
+      "version": "2026-R303",
+      "skipInvalidPlatforms": true,
+      "isJar": false,
+      "validPlatforms": [
+        "windowsx86-64",
+        "linuxathena",
+        "linuxx86-64",
+        "osxuniversal"
+      ]
+    }
+  ],
+  "cppDependencies": [
+    {
+      "groupId": "io.github.that-otter-nav",
+      "artifactId": "photonlib-cpp",
+      "version": "2026-R303",
+      "libName": "photonlib",
+      "headerClassifier": "headers",
+      "sharedLibrary": true,
+      "skipInvalidPlatforms": true,
+      "binaryPlatforms": [
+        "windowsx86-64",
+        "linuxathena",
+        "linuxx86-64",
+        "osxuniversal"
+      ]
+    },
+    {
+      "groupId": "io.github.that-otter-nav",
+      "artifactId": "photontargeting-cpp",
+      "version": "2026-R303",
+      "libName": "photontargeting",
+      "headerClassifier": "headers",
+      "sharedLibrary": true,
+      "skipInvalidPlatforms": true,
+      "binaryPlatforms": [
+        "windowsx86-64",
+        "linuxathena",
+        "linuxx86-64",
+        "osxuniversal"
+      ]
+    }
+  ],
+  "javaDependencies": [
+    {
+      "groupId": "io.github.that-otter-nav",
+      "artifactId": "photonlib-java",
+      "version": "2026-R303"
+    },
+    {
+      "groupId": "io.github.that-otter-nav",
+      "artifactId": "photontargeting-java",
+      "version": "2026-R303"
+    }
+  ]
+}
